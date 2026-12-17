@@ -1,0 +1,7 @@
+• Personal Info: Full name, date of birth, gender, photo, and ID numbers (such as Student ID, roll number, registration number, or Aadhaar).
+• Academic Info: Course or program, class/grade, academic year or semester, department, attendance, and grades or exam scores.
+• Contact & Guardian Info: Student phone number and email, residential address, and parent or guardian names and contact numbers.
+Let me know what you're working on so I can give you the exact format or info you need:
+• Form or database fields for a school, college, or app
+• Sample student data (like for SQL, Excel, or testing)
+• A specific portal or scheme (such as UDISE+, a university portal, or a state program)
